@@ -13,9 +13,8 @@ Create an assignment `submission` folder, and add all of your related files and 
 ```
 assignment1
 |-- README.md
-|--|
-|  |-- submission
-|  |  |-- index.html
+|-- submission/
+|   |-- index.html
 ```
 
 Then, push your changes to your private repository and submit the commit/tag link in blackboard.
